@@ -6,8 +6,6 @@
 	<body>
 		<script type="text/javascript">
 			// Récupération des paramètres de l'URL
-			// Pour le test : 
-			//const urlParams = new URL("https://www.wiki.i-blast.tbtech.fr/?language=fr&window=FEN_AnalyseSismique").searchParams;
 			const urlParams = new URL(window.location.toLocaleString()).searchParams;
 			let pLanguage = urlParams.get('language');
 			const pWindow = urlParams.get('window');
